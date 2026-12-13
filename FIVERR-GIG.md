@@ -1,6 +1,6 @@
 # Fiverr gig copy — Website Design
 
-Everything below is ready to paste into Fiverr. Replace `YOUR NAME` / placeholders with your details.
+Everything below is ready to paste into Fiverr. Replace the placeholders (Fiverr username, email, numbers) with your details.
 
 ---
 
